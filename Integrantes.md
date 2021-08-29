@@ -1,5 +1,5 @@
 ## Integrantes
 ***
 ### Júlio Wesley da Mota Campos
-**Formação:** Cursando 3º semestre em Sistemas de Informação (Instituto Presbiteriano Mackenzie)
+**Formação:** Cursando 3º semestre em Sistemas de Informação (Instituto Presbiteriano Mackenzie)  
 **Experiencia proficional: **

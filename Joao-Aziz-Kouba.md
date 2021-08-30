@@ -1,0 +1,1 @@
+Analista de dados pleno. 3 anos de experiencia na área de dados com o foco em marketing.  Cursando sistema de informação na universidade Mackenzie

@@ -17,3 +17,8 @@ Estágio em Realidade Virtual, Empresa Orion;
 CLT em Desenvolvimento de Softwares de Realidade Virtual para Empresas, Empresa Orion.
 
 ***
+### João Aziz Kouba
+###### Formação: Cursando 3º semestre em Sistemas de Informação (Instituto Presbiteriano Mackenzie)
+
+###### Experiência Profissional: 
+Analista de dados pleno. 3 anos de experiência na área de dados com o foco em marketing.

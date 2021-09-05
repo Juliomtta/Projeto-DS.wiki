@@ -7,3 +7,7 @@ As principais funcionalidades do sistema é permitir ao usuário criar um carrin
 
 Diagrama de Atividades
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Diagrama%20em%20branco%20(1).png)
+
+***
+Diagrama de domínio
+![](https://github.com/Juliomtta/Projeto-DS/blob/main/Diagrama_Dominio.jfif)

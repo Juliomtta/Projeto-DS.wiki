@@ -11,3 +11,6 @@ Diagrama de Atividades
 ***
 Diagrama de domínio
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Diagrama_Dominio.jfif)
+
+***
+Diagrama de Estados

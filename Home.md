@@ -14,3 +14,4 @@ Diagrama de domínio
 
 ***
 Diagrama de Estados
+![](https://github.com/Juliomtta/Projeto-DS/blob/main/Diagrama_Estados.jfif)

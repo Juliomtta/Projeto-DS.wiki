@@ -1,7 +1,7 @@
 # Projeto de Desenvolvimento de Sistemas II
 ***
 **Tema:** Sistema online voltado para venda de livros, trata-se de um e-commerce especifico a um tipo de objeto. A idéia é desenvolver uma aplicação WEB para conseguir abranger usuários que utilizem diferentes sistemas operacionais.  
-As principais funcionalidades do sistema é permitir ao usuário criar um carrinho de compras e conseguir realizar o pagamento de seus produtos através da aplicação, também permitindo que ele acompenhe as etapas do processo de entrega de seus livros.
+As principais funcionalidades do sistema é permitir ao usuário criar um carrinho de compras e conseguir realizar o pagamento de seus produtos através da aplicação, também permitindo que ele acompanhe as etapas do processo de entrega de seus livros.
 
 ***
 

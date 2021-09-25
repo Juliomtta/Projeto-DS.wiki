@@ -1,6 +1,6 @@
 ## Casos de Uso
 
-Caso de Uso Realizar Cadastro
+**Caso de Uso Realizar Cadastro**
 
 Identificador do requisito: Realizar cadastro.
 Descrição: Este caso de uso permite que o cliente realize seu cadastro.

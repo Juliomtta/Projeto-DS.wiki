@@ -66,13 +66,13 @@ Sequência de Eventos:
 3 – Sistema retorna mensagem de cadastramento efetuado com sucesso.
 Pós-Condição: Dados de cadastro de produtos incluídos no sistema.
 
-Caso de uso Gerenciar Produtos.
+Caso de uso Gerenciar Pedido.
 
-Identificador do requisito: Gerenciar produtos.
-Descrição: Este caso de uso permite que o administrador gerencie os produtos.
-Evento Iniciador: Produtos disponíveis
+Identificador do requisito: Gerenciar pedido.
+Descrição: Este caso de uso permite que o administrador gerencie os pedidos.
+Evento Iniciador: Pedidos realizados por clientes
 Atores: Administrador.
-Pré-condição: não há.
+Pré-condição: clientes fizeram a compra de produtos
 Sequência de Eventos:
 1 – Recebe o pedido.
 2 – Separa o produto

@@ -2,7 +2,7 @@
 
 **Caso de Uso Realizar Cadastro**
 
-Identificador do requisito: Realizar cadastro.
+Identificador do requisito: Realizar cadastro.<br />
 Descrição: Este caso de uso permite que o cliente realize seu cadastro.
 Evento Iniciador: Tela de cadastros disponíveis.
 Atores: Cliente.

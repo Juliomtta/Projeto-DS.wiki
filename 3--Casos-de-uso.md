@@ -20,7 +20,7 @@ Inclusões: Validar dados.<br />
 Requisitos não funcionais: se o CPF (Cadastro de Pessoas Físicas) é inválido.<br />
 Descrição: As informações descritas só poderão ser cadastras se estas forem validadas com sucesso<br />
 
-Caso de uso Buscar Livros
+**Caso de uso Buscar Livros**
 
 Identificador do requisito: Buscar livros.<br />
 Descrição: Este caso de uso permite que o cliente realize busca de produtos.<br />
@@ -28,7 +28,7 @@ Evento Iniciador: Tela de vitrine de produtos.<br />
 Atores: Cliente.<br />
 Pré-condição: não há.<br />
 
-Caso de uso Realizar Compras
+**Caso de uso Realizar Compras**
 
 Identificador do requisito: Realizar compras.<br />
 Descrição: Este caso de uso permite que o cliente efetue compras diretamente ou então inclua os itens selecionados no carrinho de compras para finalizar a compra posteriormente.<br />
@@ -42,7 +42,7 @@ Sequência de Eventos:<br />
 4 – Cliente seleciona forma de pagamento.<br />
 5 – Sistema finaliza Compra.<br />
 
-Caso de uso Rastrear Produtos
+**Caso de uso Rastrear Produtos**
 
 Identificador do requisito: Realizar Produtos<br />
 Descrição: Este caso de uso permite que o cliente rastreie o produto sempre que realizar uma compra.<br />
@@ -53,7 +53,7 @@ Sequência de Eventos:<br />
 1 – Cliente seleciona mapa de rastreio.<br />
 2 - Consegue visualizar informações de onde seu pedido está.<br />
 
-Caso de uso Cadastrar Produtos.
+**Caso de uso Cadastrar Produtos.**
 
 Identificador do requisito: Cadastrar produtos.<br />
 Descrição: Este caso de uso permite que o administrador cadastre produtos.<br />
@@ -66,7 +66,7 @@ Sequência de Eventos:<br />
 3 – Sistema retorna mensagem de cadastramento efetuado com sucesso.<br />
 Pós-Condição: Dados de cadastro de produtos incluídos no sistema.<br />
 
-Caso de uso Gerenciar Pedido.
+**Caso de uso Gerenciar Pedido.**
 
 Identificador do requisito: Gerenciar pedido.<br />
 Descrição: Este caso de uso permite que o administrador gerencie os pedidos.<br />
@@ -79,7 +79,7 @@ Sequência de Eventos:<br />
 3 – Atualiza estoque<br />
 Pós-Condição: Disponibiliza para o entregador.<br />
 
-Caso de uso Realizar Entrega
+**Caso de uso Realizar Entrega**
 
 Identificador do requisito: Realizar Entrega<br />
 Descrição: Este caso de uso permite que o entregador realize a entrega do produto.<br />
@@ -91,6 +91,9 @@ Sequência de Eventos:<br />
 2 - Consulta a melhor rota.<br />
 3 - Entrega o produto ao destino.<br />
 
+***
 
+## Diagrama de casos de uso
+![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/Caso_de_uso.png)
 
 

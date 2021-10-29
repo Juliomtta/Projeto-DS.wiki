@@ -94,7 +94,7 @@ Sequência de Eventos:<br />
 ***
 
 ## Diagrama de casos de uso
-![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/Caso_de_uso.png)
+![](https://github.com/Juliomtta/Projeto-DS/blob/45ef22626b890f9cb8366ebfe189e07274307c33/Caso_de_uso/Diagrama_Caso_de_Uso.png)
 
 ***
 ## Diagramas de sequência

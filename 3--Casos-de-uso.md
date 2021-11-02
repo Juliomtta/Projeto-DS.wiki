@@ -103,7 +103,7 @@ Ator cliente: Caso de uso Buscar livro
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/BucarProdutos.png)
 
 Ator cliente: Caso de uso Realizar compras
-![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/RealizarCompra.png)
+![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/Sequencia_Realizar_Compra.png)
 
 Ator administrador: Caso de uso Cadastrar produtos
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/CadastrarProduto.png)

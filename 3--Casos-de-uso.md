@@ -111,4 +111,4 @@ Ator administrador: Caso de uso Gerenciar pedidos
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/GerenciarPedidos.png)
 
 Ator entregador: Caso de uso Realizar entrega
-![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/Sequencia_Realizar_Compra.png)
+![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/RealizarEntrega.png)

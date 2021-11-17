@@ -104,11 +104,6 @@ Sequência de Eventos:<br />
 Ator cliente: Caso de uso Realizar compras
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/Sequencia_Realizar_Compra.png)
 
-Ator administrador: Caso de uso Cadastrar produtos
-![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/CadastrarProduto.png)
-
-Ator administrador: Caso de uso Gerenciar pedidos
-![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/GerenciarPedidos.png)
 
 Ator entregador: Caso de uso Realizar entrega
 ![](https://github.com/Juliomtta/Projeto-DS/blob/main/Caso_de_uso/RealizarEntrega.png)

@@ -102,7 +102,7 @@ Sequência de Eventos:<br />
 
 
 Ator cliente: Caso de uso Realizar compras
-![](https://github.com/Juliomtta/Projeto-DS/blob/701c73a07e71d3a33d13ee5a7acc7308094b9880/Caso_de_uso/Caso_compra.png)
+![](https://github.com/Juliomtta/Projeto-DS/blob/bebb41a41639994c4bbd343e096306f62029a95d/Caso_de_uso/Compra.png)
 
 ***
 Ator entregador: Caso de uso Realizar entrega
